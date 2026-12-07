@@ -1,0 +1,10 @@
+name: install ubuntu
+on: workflow_dispatch
+jobs:
+    job1:
+      runs-on: ubuntu-slim
+      steps:
+        - name: update apt repo
+          run: sudo apt update
+        - name: install php
+          run: sudo apt install php -y
