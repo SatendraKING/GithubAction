@@ -8,3 +8,5 @@ jobs:
           run: sudo apt update
         - name: install php
           run: sudo apt install php -y
+        - name: php  version
+          run: sudo php --version
